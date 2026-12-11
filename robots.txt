@@ -2,3 +2,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://veyndesk.github.io/sitemap.xml
+Sitemap: https://veyndesk.github.io/Locationtracker/sitemap.xml
+Sitemap: https://veyndesk.github.io/sinhala/sitemap.xml
+Sitemap: https://veyndesk.github.io/lk-calculators/sitemap.xml
+Sitemap: https://veyndesk.github.io/device-test/sitemap.xml
